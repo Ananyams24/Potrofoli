@@ -80,8 +80,8 @@ form.addEventListener("submit", function (event) {
     return;
   }
 
-  if (MY_EMAIL === "ananyams242002@gmail.com" || !MY_EMAIL.includes("@")) {
-    formNote.textContent = "Please add your email address in script.js before using the contact form.";
+    if (MY_EMAIL === "YOUR_EMAIL@example.com" || !MY_EMAIL.includes("@")) {
+      formNote.textContent = "Please add your email address in script.js before using the contact form.";
     return;
   }
 
